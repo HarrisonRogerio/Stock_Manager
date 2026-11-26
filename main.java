@@ -1,14 +1,14 @@
 import java.util.Scanner;
 import java.util.ArrayList;
 
-/* Feito ARRAYLIST. não comitado ainda */
+
 public class Main {
 
     public static void main(String[] args) {
-        Scanner read = new Scanner(System.in);
-        int opcao;
+        Scanner read = new Scanner(System.in);                
         ArrayList<String> membros = new ArrayList<>(); 
-        
+        int opcao = -1;
+
         do {
             System.out.println("Escolha uma opção: ");
             System.out.println();
@@ -16,8 +16,15 @@ public class Main {
             System.out.println("2 - Listar aventureiro");
             System.out.println("0 - Sair");
 
-            opcao = read.nextInt();
-            read.nextLine();
+            
+            if (!read.hasNextInt()) {
+                System.out.println("Apenas números!");
+                read.nextLine();
+                continue;
+            }                  
+            
+            opcao = read.nextInt();            
+            read.nextLine();        
             
 
             switch (opcao) {
@@ -25,21 +32,15 @@ public class Main {
                     System.out.println("Obrigado, até a próxima \n programa Encerrado");
                     break;
 
-
-                case 1:
-                    String nome;
+                case 1:                  
 
                     System.out.println("1 escolhida");
                     System.out.println("");
                     System.out.println("Digite seu nickname: ");
-                    nome = read.nextLine();
+                    String nome = read.nextLine();
                     membros.add(nome);
 
                     System.out.println("Bem sucedida, nome cadastrado: " + membros.get(membros.size() - 1));
-
-                    
-
-
 
                     break;
                 
