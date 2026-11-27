@@ -1,5 +1,6 @@
 import java.util.Scanner;
 import java.util.ArrayList;
+import java.util.InputMismatchException;
 
 
 public class Main {
@@ -8,7 +9,7 @@ public class Main {
         Scanner read = new Scanner(System.in);                
         ArrayList<String> membros = new ArrayList<>(); 
         int opcao = -1;       
-
+       
         do {
             System.out.println("Escolha uma opção: ");
             System.out.println();
@@ -18,8 +19,9 @@ public class Main {
 
             try {
                 opcao = read.nextInt();            
-                read.nextLine();
-            } catch (Exception e) {
+                read.nextLine();                   
+                
+            } catch (InputMismatchException e) {
                 read.nextLine();
                 System.out.println("Apenas números!");
                 continue;
@@ -41,12 +43,13 @@ public class Main {
 
                     while (nome.isBlank()) {
                         System.out.println("é necessário um Nome!");
+                        System.out.print("Nickname: ");
                         nome = read.nextLine();
                     }
 
                     membros.add(nome);
 
-                    System.out.println("Bem sucedida, nome cadastrado: " + membros.get(membros.size()));
+                    System.out.println("Bem sucedido, nome cadastrado: " + membros.get(membros.size() - 1));
 
                     break;
                 
@@ -58,11 +61,13 @@ public class Main {
                         break;
                     }
 
-                    System.out.println("Aventureiros Cadastrados: ");
+                    System.out.println("Aventureiros Cadastrados: " + membros.size());
 
                     for (int index = 0; index < membros.size(); index++) {
-                        System.out.println(index + ". " + membros.get(index));
+                        System.out.println(index + 1 +". " + membros.get(index)); //Conta a partir de 1.
                     }
+
+                    System.out.println("");
 
                     break;
 
