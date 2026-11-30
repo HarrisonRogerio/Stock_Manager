@@ -49,7 +49,7 @@ public class Main {
 
                     membros.add(nome);
 
-                    System.out.println("Bem sucedido, nome cadastrado: " + membros.get(membros.size() - 1));
+                    System.out.println("Bem sucedido, nome cadastrado: " + nome);
 
                     break;
                 
