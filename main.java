@@ -7,18 +7,18 @@ public class Main {
 
     public static void main(String[] args) {
         Scanner read = new Scanner(System.in);                
-        ArrayList<String> membros = new ArrayList<>(); 
-        int opcao = -1;       
+        ArrayList<String> products = new ArrayList<>(); 
+        int option = -1;       
        
         do {
             System.out.println("Escolha uma opção: ");
             System.out.println();
-            System.out.println("1 - Cadastrar aventureiro");
-            System.out.println("2 - Listar aventureiro");
+            System.out.println("1 - Cadastrar produto");
+            System.out.println("2 - Listar produtos");
             System.out.println("0 - Sair");
 
             try {
-                opcao = read.nextInt();            
+                option = read.nextInt();            
                 read.nextLine();                   
                 
             } catch (InputMismatchException e) {
@@ -28,7 +28,7 @@ public class Main {
             }         
             
 
-            switch (opcao) {
+            switch (option) {
                 case 0:
                     System.out.println("Obrigado, até a próxima \n programa Encerrado");
                     break;
@@ -37,34 +37,34 @@ public class Main {
 
                     System.out.println("1 escolhida");
                     System.out.println("");
-                    System.out.println("Digite seu nickname: ");                
+                    System.out.println("Digite o nome do produto: ");                
                     
-                    String nome = read.nextLine();
+                    String productName = read.nextLine();
 
-                    while (nome.isBlank()) {
-                        System.out.println("é necessário um Nome!");
-                        System.out.print("Nickname: ");
-                        nome = read.nextLine();
+                    while (productName.isBlank()) {
+                        System.out.println("é necessário um nome para o produto!");
+                        System.out.print("produto: ");
+                        productName = read.nextLine();
                     }
 
-                    membros.add(nome);
+                    products.add(productName);
 
-                    System.out.println("Bem sucedido, nome cadastrado: " + nome);
+                    System.out.println("Bem sucedido, produto cadastrado: " + productName);
 
                     break;
                 
                 case 2:
                     System.out.println("2 escolhida");  
 
-                    if (membros.isEmpty()) {
-                        System.out.println("Nenhum aventureiro está cadastrado no momento.");
+                    if (products.isEmpty()) {
+                        System.out.println("Nenhum produto está cadastrado no momento.");
                         break;
                     }
 
-                    System.out.println("Aventureiros Cadastrados: " + membros.size());
+                    System.out.println("Produtos cadastrados: " + products.size());
 
-                    for (int index = 0; index < membros.size(); index++) {
-                        System.out.println(index + 1 +". " + membros.get(index)); //Conta a partir de 1.
+                    for (int index = 0; index < products.size(); index++) {
+                        System.out.println(index + 1 +". " + products.get(index)); //Conta a partir de 1.
                     }
 
                     System.out.println("");
@@ -77,7 +77,7 @@ public class Main {
             }
 
 
-        } while(opcao != 0);
+        } while(option != 0);
 
 
         read.close();
