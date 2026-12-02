@@ -35,7 +35,7 @@ public class Main {
 
                 case 1:                  
 
-                    System.out.println("1 escolhida");
+                    
                     System.out.println("");
                     System.out.println("Digite o nome do produto: ");                
                     
@@ -54,7 +54,7 @@ public class Main {
                     break;
                 
                 case 2:
-                    System.out.println("2 escolhida");  
+                  
 
                     if (products.isEmpty()) {
                         System.out.println("Nenhum produto está cadastrado no momento.");
@@ -70,7 +70,12 @@ public class Main {
                     System.out.println("");
 
                     break;
+                
+                case 3: 
+                    
 
+
+                    break;
                 default:
                     System.out.println("Apenas números listados no menu");
                     break;
