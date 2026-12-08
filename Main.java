@@ -115,6 +115,8 @@ public class Main {
                         } else {
                             products.remove(indexRemove - 1);
 
+                            System.out.println("Produto Removido com sucesso");
+
                             for (int index = 0; index < products.size(); index++) {
                                 System.out.println(index + 1 + ": " + products.get(index));
                             }
@@ -125,7 +127,7 @@ public class Main {
                         if (emptyArray == true) {
 
                             System.out.println("Todos os itens foram removidos.");
-                            break;
+                            break;  
                         } else {
                             System.out.print("\n Deseja continuar a remover (S/N): ");
                             confirmation = read.nextLine().toUpperCase().trim();
