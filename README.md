@@ -24,3 +24,60 @@ Essas 3 funcionalidades já estão ativas. A interação é feita pelo terminal,
 ## Limitações atuais
 
 As limitações atuais ainda envolvem escalabilidade, repetição de código e reutilização no projeto.
+
+## Conceitos Aplicados
+
+Os conceitos que procurei ativamente pôr em prática no código foi:
+    · Legibilidade: Utilizei indentações, nomeclatura claras de varáveis e Lógica consistente para que qualquer pessoa, tanto iniciante quanto profissional, consiga entender.
+    · Linguagem de código universal: Nomeei variáveis e sintaxe na linguagem inglesa, por haver uma compreensão quase que universal, podendo ser entendida por qualquer um.
+    · Validação: O software possui validações para cada entrada do usuário, fazendo o programa não dar erro inesperado, mantendo a segurança para o software quanto para o usuário.
+
+## Tecnologias utilizadas
+
+Lingaugem Java:
+    Versão do JDK: 25.0.4.1
+
+## Instalação e execução
+
+### Requisitos
+
+- **JDK 11 ou superior** (desenvolvido e testado no JDK 25.0.4.1)
+- Terminal (PowerShell, CMD, Bash ou similar)
+
+Para conferir sua versão:
+
+```bash
+java -version
+```
+
+### Passo a passo
+
+1. Clone o repositório e entre na pasta:
+
+```bash
+git clone <https://github.com/HarrisonRogerio/Stock_Manager.git>
+```
+
+2. Compile o código:
+
+```bash
+javac Main.java
+```
+
+3. Execute o programa:
+
+```bash
+java Main
+```
+
+### Uso
+
+Ao iniciar, o menu é exibido no terminal. Digite o número da opção desejada:
+
+| Opção | Ação |
+|-------|------|
+| 1 | Cadastrar produto |
+| 2 | Listar produtos |
+| 3 | Remover produto |
+| 0 | Sair |
+
