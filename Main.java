@@ -110,7 +110,7 @@ public class Main {
 
                         }
 
-                        if (indexRemove < 1  && indexRemove > products.size()) {
+                        if (indexRemove < 1  || indexRemove > products.size()) {
                             System.out.println("Erro, indice fora do limite de quantidade de produtos.");
                         } else {
                             products.remove(indexRemove - 1);
