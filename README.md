@@ -80,4 +80,20 @@ Ao iniciar, o menu é exibido no terminal. Digite o número da opção desejada:
 | 2 | Listar produtos |
 | 3 | Remover produto |
 | 0 | Sair |
+## Roadmap
 
+O estágio de desenvolvimento se apresenta como beta por enquanto, conforme o projeto avança, novas tecnologias vão ser utilizadas.
+
+Com base em meus estudos, um conjunto de melhorias podem ser feitas no código fonte, principalmente no âmbito de DRY (ou, _Não Repita a si mesmo_ em português), onde a solução tem que se apresentar modularizada, fazendo com que o rastreio de bugs e comportamentos inesperados sejam otimizados.
+
+O próximo objetivo do Projeto será a modularização eficaz.
+
+## Autor
+
+Harrison Rogério, estudante de Ciência da computação.
+
+Onde pode me encontrar:
+[Github](https://github.com/HarrisonRogerio)
+
+
+> O projeto, em sua totalidade, desde o código fonte até o README foram feitos por mim. Uso de inteligência artificial apenas como ajuda cognitiva.
