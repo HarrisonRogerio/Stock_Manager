@@ -11,10 +11,6 @@ public class Main {
         ArrayList<String> products = new ArrayList<>();
         int option = -1;
 
-        products.add("Mouse");
-        products.add("Monitor");
-        products.add("teclado");
-
         do {
             System.out.println("Escolha uma opção: ");
             System.out.println();

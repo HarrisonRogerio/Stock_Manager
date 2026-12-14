@@ -39,7 +39,8 @@ Os conceitos que procurei ativamente por em prática no código foram:
 - Coleções (ArrayList)
 - Manipulação de Strings
 - Entrada de dados com `Scanner`
-- Convenções de nomenclatura
+- Convenções de 
+- Tratamento de exceções
 ## Tecnologias utilizadas
 
 | Tecnologia | Finalidade                 |
@@ -56,7 +57,7 @@ Os conceitos que procurei ativamente por em prática no código foram:
 
 - **JDK 25.0.4.1**
 - Terminal (PowerShell, CMD, Bash ou similar)
-- 
+
 
 Para conferir sua versão:
 
@@ -114,4 +115,8 @@ Harrison Rogério, estudante de Ciência da Computação.
 
 Onde pode me encontrar:
 [GitHub](https://github.com/HarrisonRogerio)
+
+## Notas
+
+A versão atual, v0.0.1, se trata de um protótipo educacional.
 
