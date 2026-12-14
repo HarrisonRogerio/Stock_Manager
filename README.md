@@ -21,6 +21,7 @@ Atualmente, o usuário consegue:
 
 Essas 3 funcionalidades já estão ativas. A interação é feita pelo terminal, por meio de entradas textuais e numéricas.
 
+
 ## Limitações atuais
 
 | Limitações funcionais               | Limitações técnicas            |

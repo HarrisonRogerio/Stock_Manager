@@ -10,6 +10,7 @@ public class Main {
         Scanner read = new Scanner(System.in);
         ArrayList<String> products = new ArrayList<>();
         int option = -1;
+        
 
         do {
             System.out.println("Escolha uma opção: ");
