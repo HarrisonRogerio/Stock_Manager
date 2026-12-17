@@ -13,6 +13,22 @@ public class Main {
         System.out.println("0 - Sair");
     }
 
+    private static int readOption(Scanner read) {        
+
+            while (true) {
+                try {
+                    int number = read.nextInt();
+                    read.nextLine();
+
+                    return number;
+                } catch (InputMismatchException e) {
+                    System.out.println("Apenas números!");
+                    read.nextLine();
+                                
+                }
+            }
+        }
+
     public static void main(String[] args) {
         Scanner read = new Scanner(System.in);
         ArrayList<String> products = new ArrayList<>();
@@ -21,6 +37,10 @@ public class Main {
         do {
 
             showMenu();
+
+            option = readOption(read);
+
+            System.out.println("BOA");
 
             try {
                 option = read.nextInt();
