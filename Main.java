@@ -2,23 +2,25 @@ import java.util.Scanner;
 import java.util.ArrayList;
 import java.util.InputMismatchException;
 
-
-
 public class Main {
+
+    private static void showMenu() {
+        System.out.println("Escolha uma opção: ");
+        System.out.println();
+        System.out.println("1 - Cadastrar produto");
+        System.out.println("2 - Listar produtos");
+        System.out.println("3 - Remover produto");
+        System.out.println("0 - Sair");
+    }
 
     public static void main(String[] args) {
         Scanner read = new Scanner(System.in);
         ArrayList<String> products = new ArrayList<>();
         int option = -1;
-        
 
         do {
-            System.out.println("Escolha uma opção: ");
-            System.out.println();
-            System.out.println("1 - Cadastrar produto");
-            System.out.println("2 - Listar produtos");
-            System.out.println("3 - Remover produto");
-            System.out.println("0 - Sair");
+
+            showMenu();
 
             try {
                 option = read.nextInt();
@@ -107,7 +109,7 @@ public class Main {
 
                         }
 
-                        if (indexRemove < 1  || indexRemove > products.size()) {
+                        if (indexRemove < 1 || indexRemove > products.size()) {
                             System.out.println("Erro, indice fora do limite de quantidade de produtos.");
                         } else {
                             products.remove(indexRemove - 1);
@@ -124,12 +126,11 @@ public class Main {
                         if (emptyArray == true) {
 
                             System.out.println("Todos os itens foram removidos.");
-                            break;  
+                            break;
                         } else {
                             System.out.print("\n Deseja continuar a remover (S/N): ");
                             confirmation = read.nextLine().toUpperCase().trim();
                         }
-                        
 
                     } while (confirmation.equals("S"));
 
