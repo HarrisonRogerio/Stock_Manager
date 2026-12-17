@@ -13,21 +13,37 @@ public class Main {
         System.out.println("0 - Sair");
     }
 
-    private static int readOption(Scanner read) {        
+    private static int readOption(Scanner read) {
 
-            while (true) {
-                try {
-                    int number = read.nextInt();
-                    read.nextLine();
+        while (true) {
+            try {
+                int number = read.nextInt();
+                read.nextLine();
 
-                    return number;
-                } catch (InputMismatchException e) {
-                    System.out.println("Apenas números!");
-                    read.nextLine();
-                                
-                }
+                return number;
+            } catch (InputMismatchException e) {
+                System.out.println("Apenas números!");
+                read.nextLine();
+
             }
         }
+    }
+
+    private static void registerProduct(ArrayList<String> products, Scanner read) {
+
+        System.out.print("Digite o nome do produto: ");
+
+        String productName = read.nextLine();
+
+        while (productName.isBlank()) {
+            System.out.println("Por favor, digite o nome do produto.");
+            productName = read.nextLine();
+        }
+
+        products.add(productName);
+        System.out.println("Produto " + productName + " cadastrado com sucesso!");
+
+    }
 
     public static void main(String[] args) {
         Scanner read = new Scanner(System.in);
@@ -38,19 +54,7 @@ public class Main {
 
             showMenu();
 
-            option = readOption(read);
-
-            System.out.println("BOA");
-
-            try {
-                option = read.nextInt();
-                read.nextLine();
-
-            } catch (InputMismatchException e) {
-                read.nextLine();
-                System.out.println("Apenas números!");
-                continue;
-            }
+            option = readOption(read);            
 
             switch (option) {
                 case 0:
@@ -59,20 +63,7 @@ public class Main {
 
                 case 1:
 
-                    System.out.println("");
-                    System.out.println("Digite o nome do produto: ");
-
-                    String productName = read.nextLine();
-
-                    while (productName.isBlank()) {
-                        System.out.println("é necessário um nome para o produto!");
-                        System.out.print("produto: ");
-                        productName = read.nextLine();
-                    }
-
-                    products.add(productName);
-
-                    System.out.println("Bem sucedido, produto cadastrado: " + productName);
+                   registerProduct(products, read);
 
                     break;
 
